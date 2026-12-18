@@ -40,7 +40,7 @@ function fresh(){
  add(0,[2,3,4,5]);add(4,[3,4,5,6]);add(2,[5,6,7,8]);add(5,[6,7,8,9]);add(8,[7,8,10]);add(6,[9,10,12])
  add(1,[4,5,6,7,8]);add(7,[6,8,9]);add(3,[3,4,5,5,6,7,8])
  for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
- const cards=[0,1,2,3].map(id=>deck.splice(deck.findIndex(c=>c.id===id),1)[0])
+ const cards=deck.splice(0,4)
  s={deck,cards,hp:20,room:1,fuel:2,weapon:null,used:false,done:0}
  render(true)
 }
