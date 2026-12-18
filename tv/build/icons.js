@@ -1,0 +1,38 @@
+const icons = {
+  grid: '<rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/>',
+  cube: '<path d="m12 2 9.3 5.2v10L12 22l-9.3-4.8v-10L12 2Zm0 20V12L2.7 7.2M12 12l9.3-4.8M7.3 4.6l9.4 5.1"/>',
+  hammer: '<path d="m13.8 12.2-8.9 9a2 2 0 0 1-2.8-2.8l9-9M9 7l6 6 1-1 2 2 4-4-2-2-1 1-5-5Q11 1 6 3l4 3Z"/>',
+  sound: '<path d="M11 4 5 9H2v6h3l6 5zM15 8q4 4 0 8m3-11q7 7 0 14"/>',
+  mute: '<path d="M11 4 5 9H2v6h3l6 5zM16 9l6 6m-6 0 6-6"/>',
+  gear: '<path d="M10 2h4l.8 2.5 2 .9 2.5-1.1 2.1 3.5-1.9 2.1.1 2.4 2 1.9-1.9 3.7-2.8-.6-2 1.3-.6 2.9h-4.2l-.8-2.7-2.1-1.1-2.7.7L2.4 15l1.9-2.2v-2.3L2.4 8.4l2-3.6 2.8.8 2-1.1Z"/><circle cx="12" cy="12" r="3.4"/>',
+  star: '<path fill="#ffac13" stroke="#ffac13" d="m12 2 3.1 6.3 7 .9-5 5 1.1 7-6.2-3.3-6.2 3.3 1.1-7-5-5 7-.9Z"/>',
+  brick: '<path d="m2 10 12-6 8 4-12 6-8-4v6l8 4 12-6V8m-12 6v6M7 7V5m5 5V8m4-1V5"/>',
+  level: '<path stroke-width="3.3" d="M5 19v-4m7 4V10m7 9V5"/>',
+  clock: '<circle cx="12" cy="12" r="9.2"/><path d="M12 6v6l4 2"/>',
+  play: '<path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/>',
+  heart: '<path d="M12 21S2 14.6 2 8.6C2 3 9 1 12 6.4 15 1 22 3 22 8.6 22 14.6 12 21 12 21Z"/>',
+  left: '<path d="m14.5 5-7 7 7 7"/>',
+  right: '<path d="m9.5 5 7 7-7 7"/>',
+  down: '<path d="m6 9 6 6 6-6"/>',
+  search: '<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
+  sort: '<path d="M8 20V4L4 8m4-4 4 4m4-4v16l-4-4m4 4 4-4"/>',
+  flower:
+    '<path stroke="#328752" d="M12 13v9m0-1 7-4m-7 4-7-4"/><g fill="#fb729b" stroke="#fb729b"><circle cx="12" cy="5" r="3.3"/><circle cx="7" cy="9" r="3.3"/><circle cx="9" cy="14" r="3.3"/><circle cx="15" cy="14" r="3.3"/><circle cx="17" cy="9" r="3.3"/></g><circle cx="12" cy="10" r="3.3" fill="#ffd047" stroke="none"/>',
+  house:
+    '<path fill="#f9b13c" stroke="none" d="M4 9h16v12H4z"/><path stroke="#eb5233" fill="#eb5233" d="M2 11 12 2l10 9Z"/><path stroke="#935137" fill="#935137" d="M10 21v-6h4v6Z"/>',
+  car: '<path stroke="#3296ed" fill="#3296ed" d="M2 17v-6l3-1 3-5h9l3 6 2 1v5Z"/><path stroke="none" fill="#dbf7ff" d="M7 10 9 7h3v3Zm7-3h2l1.5 3H14Z"/><g fill="#344155" stroke="#344155"><circle cx="6" cy="17" r="2.6"/><circle cx="18" cy="17" r="2.6"/></g>',
+  paw: '<g fill="#a370de" stroke="#a370de"><circle cx="4" cy="10" r="1.8"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="5" r="2"/><circle cx="20" cy="10" r="1.8"/><path d="M5 18Q5 14 12 10Q19 14 19 18Q19 22 12 20Q5 22 5 18Z"/></g>',
+  close: '<path d="m6 6 12 12M6 18 18 6"/>',
+  check: '<path d="m4 12 5 5L20 6"/>',
+  undo: '<path d="M3 11h12q6 0 6 6v2M9 5l-6 6 6 6"/>',
+  redo: '<path d="M21 11H9q-6 0-6 6v2M15 5l6 6-6 6"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  minus: '<path d="M5 12h14"/>',
+  reset: '<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/>',
+  hint: '<path d="M9 18v-1C9 14 5 14 5 9a7 7 0 0 1 14 0c0 5-4 5-4 8v1ZM10 22h4"/>',
+  trash: '<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/>',
+  eye: '<path d="M2 12Q12-4 22 12 12 28 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+  expand: '<path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/>',
+}
+export const icon = (key, n = 20) =>
+  `<svg aria-hidden="true" viewBox="0 0 24 24" width="${n}" height="${n}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${icons[key]}</svg>`

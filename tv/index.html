@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#080d10" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Lime Lizard Games • TV</title>
+    <link rel="icon" href="head.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="build/outfit.woff2" crossorigin />
+    <link rel="stylesheet" href="tv.css" />
+    <script type="module" src="tv.js"></script>
+  </head>
+  <body>
+    <div id="hub">
+      <header>
+        <div class="brand"><img src="logo.svg" alt="Lime Lizard Games" /><b>TV</b></div>
+        <nav>
+          <button data-do="home" class="active"><i data-icon="home"></i>Home</button
+          ><button data-do="favorites"><i data-icon="heart"></i>Favorites</button
+          ><button data-do="controls"><i data-icon="pad"></i>Controls</button>
+        </nav>
+        <div class="tools">
+          <button data-do="pair" class="phone"><i data-icon="phone"></i><span>Pair phone</span></button
+          ><button data-do="profile" aria-label="Switch player" class="profile">
+            <span class="avatar">P1</span><i data-icon="chevron"></i>
+          </button>
+        </div>
+      </header>
+      <main>
+        <section id="feature" aria-label="Game details"></section>
+        <section id="shelf">
+          <div class="shelf-title">
+            <h2>Game library</h2>
+            <span id="number"></span>
+          </div>
+          <div id="tiles"></div>
+        </section>
+      </main>
+      <footer>
+        <div id="legend"></div>
+        <div id="status"></div>
+        <button data-do="full" aria-label="Toggle full screen"><i data-icon="expand"></i></button>
+      </footer>
+    </div>
+    <div id="stage" hidden>
+      <div id="screen"></div>
+      <div id="bar">
+        <button data-do="exit"><i data-icon="back"></i>Hub</button><span></span
+        ><button data-do="controls"><i data-icon="pad"></i>Controls</button>
+      </div>
+    </div>
+    <dialog aria-labelledby="heading">
+      <div class="title">
+        <h2 id="heading"></h2>
+        <button aria-label="Close" data-do="dismiss"><i data-icon="close"></i></button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <div id="notice" role="status"></div>
+  </body>
+</html>

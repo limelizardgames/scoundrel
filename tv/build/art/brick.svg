@@ -1,0 +1,7 @@
+<svg viewBox="0 0 60 56" xmlns="http://www.w3.org/2000/svg">
+<path fill="#ef392d" d="M2 19h56v21Q58 42 56 43L32 55Q30 56 28 55L4 43Q2 42 2 40Z"/>
+<path fill="#cb231e" d="M30 28L58 17V40Q58 42 56 43L32 55L30 55.5Z"/>
+<path fill="#ff6950" d="M3 16L28 4Q30 3 32 4L57 16Q59 18 57 19L32 32Q30 33 28 32L3 19Q1 18 3 16"/>
+<g id="stud"><path fill="#e22b22" d="M22.5 5h15v5a7.5 3.9 0 1 1-15 0Z"/><ellipse fill="#ff8267" cx="30" cy="5" rx="7.5" ry="3.9"/></g>
+<use href="#stud" x="-13" y="6.5"/><use href="#stud" x="13" y="6.5"/><use href="#stud" y="13"/>
+</svg>

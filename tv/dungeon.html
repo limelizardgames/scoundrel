@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scoundrel • The Hollow Keep | Lime Lizard Games</title>
+  <link rel="stylesheet" href="../style.css" />
+  <body>
+    <div id="sparks"></div>
+    <header>
+      <button id="help" aria-label="How to play"><i data-icon="book"></i><span>How to play</span></button>
+      <div>
+        <button id="audio" aria-label="Mute sound"></button
+        ><button id="reset" aria-label="New run" title="New run"><i data-icon="reset"></i></button>
+      </div>
+    </header>
+    <main>
+      <div class="logo">
+        <h1>Scoundrel</h1>
+        <div class="line">The Hollow Keep</div>
+      </div>
+      <section>
+        <h2 id="room"></h2>
+        <div id="hint" aria-live="polite"></div>
+      </section>
+      <div id="cards"></div>
+      <footer>
+        <div>
+          <i data-icon="heart"></i>
+          <div>
+            <label>Health</label><strong id="hp"></strong>
+            <div class="bar"><div></div></div>
+          </div>
+        </div>
+        <div>
+          <i data-icon="blade"></i>
+          <div><label>Weapon</label><strong id="weapon"></strong></div>
+        </div>
+        <div>
+          <i data-icon="deck"></i>
+          <div><label>Dungeon</label><strong id="left"></strong></div>
+        </div>
+      </footer>
+      <button id="flee"><i data-icon="lamp"></i>Flee room <span></span></button>
+    </main>
+    <dialog aria-labelledby="headline">
+      <button id="close" aria-label="Close">×</button>
+      <h2 id="headline"></h2>
+      <article></article>
+      <div id="choices"></div>
+    </dialog>
+    <script src="dungeon.js"></script>
+  </body>
+</html>
